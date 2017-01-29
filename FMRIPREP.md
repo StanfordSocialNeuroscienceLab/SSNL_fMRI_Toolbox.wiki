@@ -1,0 +1,1 @@
+1. Install Docker: https://docs.docker.com/docker-for-mac/
