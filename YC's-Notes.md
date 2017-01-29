@@ -16,7 +16,7 @@
 2. Install FSL
 3. ANTS (http://stnava.github.io/ANTs/)
     * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/
-4.
-5. AFNI (https://afni.nimh.nih.gov/afni/)
-6. 
+4. AFNI (https://afni.nimh.nih.gov/afni/)
+    * https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/background_install/install_instructs/steps_mac.html
+5. 
 
