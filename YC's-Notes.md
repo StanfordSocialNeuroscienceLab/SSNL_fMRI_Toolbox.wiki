@@ -18,3 +18,4 @@
     * https://afni.nimh.nih.gov/pub/dist/HOWTO/howto/ht00_inst/html/mac_10.78.html
 5. Install ANTs
     * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/ 
+    * see also ants notes here to figure out how to set path correctly: http://miykael.github.io/nipype-beginner-s-guide/installation.html
