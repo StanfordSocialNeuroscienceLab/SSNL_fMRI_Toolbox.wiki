@@ -6,8 +6,10 @@
     * The shared folder will be in /media/****
 3. Install MRIQC
     * Note: You might have to install pip first (pip.pypa.io)
-4. Arrange Data in BIDS Format, and check with BIDS validator
-FAILED
+    * If you get "_posixsubprocess.c:3:20: fatal error: Python.h: No such file or directory" error, you have to install python-dev: https://www.raspberrypi.org/forums/viewtopic.php?f=32&t=144394
+5. 
+6. Arrange Data in BIDS Format, and check with BIDS validator
+7. ST0OPPED HERE
 
 ### Trying to install locally
 1. Install MRIQC: http://mriqc.readthedocs.io/en/latest/
