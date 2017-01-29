@@ -13,8 +13,8 @@
 ### Trying to install locally
 1. Install MRIQC: http://mriqc.readthedocs.io/en/latest/
 2. Install FSL
-3. AFNI (https://afni.nimh.nih.gov/afni/)
+3. Install AFNI (https://afni.nimh.nih.gov/afni/)
     * https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/background_install/install_instructs/steps_mac.html
     * https://afni.nimh.nih.gov/pub/dist/HOWTO/howto/ht00_inst/html/mac_10.78.html
-5. Retry installing ANTS
+5. Install ANTs
     * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/ 
