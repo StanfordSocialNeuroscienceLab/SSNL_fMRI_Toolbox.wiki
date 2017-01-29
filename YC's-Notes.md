@@ -1,3 +1,7 @@
+## BIDS Format
+* http://bids.neuroimaging.io/
+
+## MRIQC
 ### Trying to install via Neurodebbian
 1. Installing NeuroDebbian:
     * http://neuro.debian.net/
@@ -19,3 +23,5 @@
 5. Install ANTs
     * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/ 
     * see also ants notes here to figure out how to set path correctly: http://miykael.github.io/nipype-beginner-s-guide/installation.html
+6. Turns out there are other dependencies (e.g., nipype, nilearn) - so make sure you install them/upgrade older versions.
+7. Great, they need the developer version of nipype - at this point, I'm giving up and writing an email to Oscar
