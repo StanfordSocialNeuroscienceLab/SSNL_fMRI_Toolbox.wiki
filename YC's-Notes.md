@@ -8,7 +8,7 @@
 4. Arrange Data in BIDS Format, and check with BIDS validator
 FAILED
 
-Trying to install locally
+### Trying to install locally
 1. Install MRIQC: http://mriqc.readthedocs.io/en/latest/
 2. Install FSL
 3. ANTS (http://stnava.github.io/ANTs/)
