@@ -1,3 +1,4 @@
+### Trying to install via Neurodebbian
 1. Installing NeuroDebbian:
     * http://neuro.debian.net/
 2. Making local files available on local machine
