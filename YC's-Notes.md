@@ -7,16 +7,14 @@
 3. Install MRIQC
     * Note: You might have to install pip first (pip.pypa.io)
     * If you get "_posixsubprocess.c:3:20: fatal error: Python.h: No such file or directory" error, you have to install python-dev: https://www.raspberrypi.org/forums/viewtopic.php?f=32&t=144394
-5. 
-6. Arrange Data in BIDS Format, and check with BIDS validator
-7. ST0OPPED HERE
+4. Arrange Data in BIDS Format, and check with BIDS validator
+5. ST0OPPED HERE
 
 ### Trying to install locally
 1. Install MRIQC: http://mriqc.readthedocs.io/en/latest/
 2. Install FSL
-3. ANTS (http://stnava.github.io/ANTs/)
-    * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/
-4. AFNI (https://afni.nimh.nih.gov/afni/)
+3. AFNI (https://afni.nimh.nih.gov/afni/)
     * https://afni.nimh.nih.gov/pub/dist/doc/htmldoc/background_install/install_instructs/steps_mac.html
-5. 
-
+    * https://afni.nimh.nih.gov/pub/dist/HOWTO/howto/ht00_inst/html/mac_10.78.html
+5. Retry installing ANTS
+    * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/ 
