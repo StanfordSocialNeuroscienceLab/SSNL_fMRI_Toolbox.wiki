@@ -15,9 +15,8 @@
 1. Install MRIQC: http://mriqc.readthedocs.io/en/latest/
 2. Install FSL
 3. ANTS (http://stnava.github.io/ANTs/)
-    - ANTS is kind of a nightmare to install
-    - The instructions are difficult to read, and it's difficult to even know where to look
-    - My suggestion is to download the "install_anstr_packages.sh" script, try to install it, and each time it fails, install whatever is missing (e.g., using homebrew - brew install wget)
-4. AFNI (https://afni.nimh.nih.gov/afni/)
-3. 
+    * https://brianavants.wordpress.com/2012/04/13/updated-ants-compile-instructions-april-12-2012/
+4.
+5. AFNI (https://afni.nimh.nih.gov/afni/)
+6. 
 
