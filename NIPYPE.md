@@ -1,0 +1,1 @@
+Where to start? http://miykael.github.io/nipype-beginner-s-guide/index.html
